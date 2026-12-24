@@ -1,0 +1,22 @@
+{
+    "channel":  "test",
+    "base_version_code":  17101,
+    "patch_version":  1,
+    "display":  "v17.10.1 · 熱更 1",
+    "pck":  "patch_17101_1_db65150f.pck",
+    "size":  166664,
+    "sha256":  "db65150fdfd0276fc279b8bc6d5132e653af392d1a6e79c8d6c51b216cd239ff",
+    "save_schema":  2,
+    "min_save_schema":  1,
+    "rollback_safe":  true,
+    "has_scripts":  false,
+    "revoked":  [
+
+                ],
+    "notes":  {
+                  "zh":  "示范更新：确认热更新可以用。设定页「游戏更新」那一行后面会多出「（示范包）」。",
+                  "zh_TW":  "示範更新：確認熱更新可以用。設定頁「遊戲更新」那一行後面會多出「（示範包）」。",
+                  "en":  "Demo update to confirm hot updates work. The Game Updates line in Settings now ends with (demo)."
+              },
+    "published":  "2026-12-24T18:46:31Z"
+}
