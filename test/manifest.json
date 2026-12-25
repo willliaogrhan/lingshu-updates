@@ -1,22 +1,22 @@
 {
     "channel":  "test",
     "base_version_code":  17101,
-    "patch_version":  1,
-    "display":  "v17.10.1 · 熱更 1",
-    "pck":  "patch_17101_1_db65150f.pck",
-    "size":  166664,
-    "sha256":  "db65150fdfd0276fc279b8bc6d5132e653af392d1a6e79c8d6c51b216cd239ff",
+    "patch_version":  2,
+    "display":  "v17.10.1 · 熱更 2",
+    "pck":  "patch_17101_2_421037ad.pck",
+    "size":  234804,
+    "sha256":  "421037ad1fd54ef61093bfc63956e252a8e89fd50b7403910e5f5690c98e9e56",
     "save_schema":  2,
     "min_save_schema":  1,
     "rollback_safe":  true,
-    "has_scripts":  false,
+    "has_scripts":  true,
     "revoked":  [
 
                 ],
     "notes":  {
-                  "zh":  "示范更新：确认热更新可以用。设定页「游戏更新」那一行后面会多出「（示范包）」。",
-                  "zh_TW":  "示範更新：確認熱更新可以用。設定頁「遊戲更新」那一行後面會多出「（示範包）」。",
-                  "en":  "Demo update to confirm hot updates work. The Game Updates line in Settings now ends with (demo)."
+                  "zh":  "修正部分手机画面只显示在中间的问题",
+                  "zh_TW":  "修正部分手機畫面只顯示在中間的問題",
+                  "en":  "Fixed the game showing only in the middle of the screen on some phones"
               },
-    "published":  "2026-12-24T18:46:31Z"
+    "published":  "2026-12-25T09:14:23Z"
 }
