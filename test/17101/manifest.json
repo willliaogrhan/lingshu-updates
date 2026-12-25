@@ -1,11 +1,11 @@
 {
     "channel":  "test",
     "base_version_code":  17101,
-    "patch_version":  3,
-    "display":  "v17.10.2 · 熱更 3",
-    "pck":  "patch_17101_3_20a2a442.pck",
-    "size":  1193208,
-    "sha256":  "20a2a442ccff263edd3a52a40801684fc148b150468fcfb04fafde82707ac324",
+    "patch_version":  4,
+    "display":  "v17.10.2 · 熱更 4",
+    "pck":  "patch_17101_4_ff527443.pck",
+    "size":  1341452,
+    "sha256":  "ff52744397bef469a48df3109367c7706ae7f731d0cd846c29a932c00464bd14",
     "save_schema":  2,
     "min_save_schema":  1,
     "rollback_safe":  true,
@@ -14,9 +14,9 @@
 
                 ],
     "notes":  {
-                  "zh":  "门客调整：新招募的门客，专长会和最强的能力同一类。已有的门客也已自动调整。没有任何建筑的加成会下降。另外修正功法详情里「更多来源」按钮被挤成直条、升级用书那行显示不全的问题。",
-                  "zh_TW":  "門客調整：新招募的門客，專長會和最強的能力同一類。已有的門客也已自動調整。沒有任何建築的加成會下降。另外修正功法詳情裡「更多來源」按鈕被擠成直條、升級用書那行顯示不全的問題。",
-                  "en":  "Retainers: new recruits now get a specialty that matches their strongest ability. Existing retainers were adjusted automatically. No building bonus goes down. Also fixed the squeezed More sources button and the cut-off upgrade line in manual details."
+                  "zh":  "宝石合成改成选几颗几级一键合成；背包和锻造房都有「合成宝石」入口；修正宝石分页的件数和多余的出售按钮。",
+                  "zh_TW":  "寶石合成改成選幾顆幾級一鍵合成；背包和鍛造房都有「合成寶石」入口；修正寶石分頁的件數和多餘的出售按鈕。",
+                  "en":  "Gem combining now works by choosing a level and amount, then one tap. Both the Bag and the Forge have a Combine Gems button. Fixed the item count and the extra sell buttons on the Gem tab."
               },
-    "published":  "2026-12-25T11:54:46Z"
+    "published":  "2026-12-25T15:03:45Z"
 }
