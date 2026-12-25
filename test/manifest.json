@@ -1,11 +1,11 @@
 {
     "channel":  "test",
     "base_version_code":  17101,
-    "patch_version":  2,
-    "display":  "v17.10.1 · 熱更 2",
-    "pck":  "patch_17101_2_421037ad.pck",
-    "size":  234804,
-    "sha256":  "421037ad1fd54ef61093bfc63956e252a8e89fd50b7403910e5f5690c98e9e56",
+    "patch_version":  3,
+    "display":  "v17.10.2 · 熱更 3",
+    "pck":  "patch_17101_3_20a2a442.pck",
+    "size":  1193208,
+    "sha256":  "20a2a442ccff263edd3a52a40801684fc148b150468fcfb04fafde82707ac324",
     "save_schema":  2,
     "min_save_schema":  1,
     "rollback_safe":  true,
@@ -14,9 +14,9 @@
 
                 ],
     "notes":  {
-                  "zh":  "修正部分手机画面只显示在中间的问题",
-                  "zh_TW":  "修正部分手機畫面只顯示在中間的問題",
-                  "en":  "Fixed the game showing only in the middle of the screen on some phones"
+                  "zh":  "门客调整：新招募的门客，专长会和最强的能力同一类。已有的门客也已自动调整。没有任何建筑的加成会下降。另外修正功法详情里「更多来源」按钮被挤成直条、升级用书那行显示不全的问题。",
+                  "zh_TW":  "門客調整：新招募的門客，專長會和最強的能力同一類。已有的門客也已自動調整。沒有任何建築的加成會下降。另外修正功法詳情裡「更多來源」按鈕被擠成直條、升級用書那行顯示不全的問題。",
+                  "en":  "Retainers: new recruits now get a specialty that matches their strongest ability. Existing retainers were adjusted automatically. No building bonus goes down. Also fixed the squeezed More sources button and the cut-off upgrade line in manual details."
               },
-    "published":  "2026-12-25T09:14:23Z"
+    "published":  "2026-12-25T11:54:46Z"
 }

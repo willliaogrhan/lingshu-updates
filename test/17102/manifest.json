@@ -1,0 +1,22 @@
+{
+    "channel":  "test",
+    "base_version_code":  17102,
+    "patch_version":  1,
+    "display":  "v17.10.2 · 熱更 1",
+    "pck":  "patch_17102_1_335112d0.pck",
+    "size":  958520,
+    "sha256":  "335112d01bb5171384965c32b55d7dc33f54099c2b029fb1ed53b8b9ea3ee0fc",
+    "save_schema":  2,
+    "min_save_schema":  1,
+    "rollback_safe":  true,
+    "has_scripts":  true,
+    "revoked":  [
+
+                ],
+    "notes":  {
+                  "zh":  "门客调整：新招募的门客，专长会和最强的能力同一类。已有的门客也已自动调整。没有任何建筑的加成会下降。另外修正功法详情里「更多来源」按钮被挤成直条、升级用书那行显示不全的问题。",
+                  "zh_TW":  "門客調整：新招募的門客，專長會和最強的能力同一類。已有的門客也已自動調整。沒有任何建築的加成會下降。另外修正功法詳情裡「更多來源」按鈕被擠成直條、升級用書那行顯示不全的問題。",
+                  "en":  "Retainers: new recruits now get a specialty that matches their strongest ability. Existing retainers were adjusted automatically. No building bonus goes down. Also fixed the squeezed More sources button and the cut-off upgrade line in manual details."
+              },
+    "published":  "2026-12-25T11:52:38Z"
+}
