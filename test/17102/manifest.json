@@ -1,11 +1,11 @@
 {
     "channel":  "test",
     "base_version_code":  17102,
-    "patch_version":  2,
-    "display":  "v17.10.2 · 熱更 2",
-    "pck":  "patch_17102_2_b41a6cb8.pck",
-    "size":  1274464,
-    "sha256":  "b41a6cb815f96ea99fb3877c7819850a9b088fe8db9a406bc7f1e57011f85424",
+    "patch_version":  3,
+    "display":  "v17.10.2 · 熱更 3",
+    "pck":  "patch_17102_3_6efa523f.pck",
+    "size":  2030740,
+    "sha256":  "6efa523f13d1f57fa1d2875c051a16d5baf55907d17c7c37a9dd1c958073f293",
     "save_schema":  2,
     "min_save_schema":  1,
     "rollback_safe":  true,
@@ -14,9 +14,9 @@
 
                 ],
     "notes":  {
-                  "zh":  "宝石合成改成选几颗几级一键合成；背包和锻造房都有「合成宝石」入口；修正宝石分页的件数和多余的出售按钮。",
-                  "zh_TW":  "寶石合成改成選幾顆幾級一鍵合成；背包和鍛造房都有「合成寶石」入口；修正寶石分頁的件數和多餘的出售按鈕。",
-                  "en":  "Gem combining now works by choosing a level and amount, then one tap. Both the Bag and the Forge have a Combine Gems button. Fixed the item count and the extra sell buttons on the Gem tab."
+                  "zh":  "红装有了各自的特殊效果；新手任务条一步步带你玩新玩法；试炼塔的人打塔也有经验。心法副本写出建议等级，打输会说明奖励和门票。塔商店红装价格、赤金戒、碧玉戒有调整。",
+                  "zh_TW":  "紅裝有了各自的特殊效果；新手任務條一步步帶你玩新玩法；試煉塔的人打塔也有經驗。心法副本寫出建議等級，打輸會說明獎勵和門票。塔商店紅裝價格、赤金戒、碧玉戒有調整。",
+                  "en":  "Red gear now has its own special effects. A quest bar guides you through each new feature. Trial Tower fighters now earn EXP. Manual Dungeon shows suggested levels and explains rewards and tickets when you lose. Tower shop red gear prices, Red Gold Ring and Green Jade Ring were adjusted."
               },
-    "published":  "2026-12-25T15:05:39Z"
+    "published":  "2026-12-26T08:24:04Z"
 }
