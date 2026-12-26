@@ -1,11 +1,11 @@
 {
     "channel":  "test",
     "base_version_code":  17102,
-    "patch_version":  3,
-    "display":  "v17.10.2 · 熱更 3",
-    "pck":  "patch_17102_3_6efa523f.pck",
-    "size":  2030740,
-    "sha256":  "6efa523f13d1f57fa1d2875c051a16d5baf55907d17c7c37a9dd1c958073f293",
+    "patch_version":  4,
+    "display":  "v17.10.2 · 熱更 4",
+    "pck":  "patch_17102_4_953328c7.pck",
+    "size":  2099412,
+    "sha256":  "953328c705384008225b04fd5f39ec1fe447165b38bc9093939c253d63c2dce0",
     "save_schema":  2,
     "min_save_schema":  1,
     "rollback_safe":  true,
@@ -14,9 +14,9 @@
 
                 ],
     "notes":  {
-                  "zh":  "红装有了各自的特殊效果；新手任务条一步步带你玩新玩法；试炼塔的人打塔也有经验。心法副本写出建议等级，打输会说明奖励和门票。塔商店红装价格、赤金戒、碧玉戒有调整。",
-                  "zh_TW":  "紅裝有了各自的特殊效果；新手任務條一步步帶你玩新玩法；試煉塔的人打塔也有經驗。心法副本寫出建議等級，打輸會說明獎勵和門票。塔商店紅裝價格、赤金戒、碧玉戒有調整。",
-                  "en":  "Red gear now has its own special effects. A quest bar guides you through each new feature. Trial Tower fighters now earn EXP. Manual Dungeon shows suggested levels and explains rewards and tickets when you lose. Tower shop red gear prices, Red Gold Ring and Green Jade Ring were adjusted."
+                  "zh":  "修正：试炼塔队伍分页的一键换装现在会帮塔队全员换装。队伍页的「地图队／塔队」切换固定在上方，页面还能往下捲时边缘有阴影。心法副本任务延到普通 3-08 之后，并标出建议等级。挂机连输会自动退回打得过的关卡。射雕弓、赤焰甲、凌波履、龙渊剑加强。",
+                  "zh_TW":  "修正：試煉塔隊伍分頁的一鍵換裝現在會幫塔隊全員換裝。隊伍頁的「地圖隊／塔隊」切換固定在上方，頁面還能往下捲時邊緣有陰影。心法副本任務延到普通 3-08 之後，並標出建議等級。掛機連輸會自動退回打得過的關卡。射雕弓、赤焰甲、凌波履、龍淵劍加強。",
+                  "en":  "Fixed: Auto Equip on the Tower Party tab now equips the whole Tower Party. The Map Party / Tower Party switch stays at the top, and scrollable pages show a shadow at the edge. The Manual Dungeon quest now comes after Normal 3-08 and shows suggested levels. Idle battles move back to a stage you can win after a losing streak. Four red gear items were strengthened."
               },
-    "published":  "2026-12-26T08:24:04Z"
+    "published":  "2026-12-26T14:24:32Z"
 }
