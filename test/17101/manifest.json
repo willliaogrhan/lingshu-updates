@@ -1,11 +1,11 @@
 {
     "channel":  "test",
     "base_version_code":  17101,
-    "patch_version":  6,
-    "display":  "v17.10.2 · 熱更 6",
-    "pck":  "patch_17101_6_2391a3be.pck",
-    "size":  2144312,
-    "sha256":  "2391a3be83f6b6c8ec1d5bfd01863ae3ebe7ec45f666533ad1b6761433b22a19",
+    "patch_version":  7,
+    "display":  "v17.10.2 · 熱更 7",
+    "pck":  "patch_17101_7_45c7c751.pck",
+    "size":  2312200,
+    "sha256":  "45c7c751c88bc6fc19023580c812bf23cfbba806979f20a0be268f7b1bded709",
     "save_schema":  2,
     "min_save_schema":  1,
     "rollback_safe":  true,
@@ -14,9 +14,9 @@
 
                 ],
     "notes":  {
-                  "zh":  "修正：试炼塔队伍分页的一键换装现在会帮塔队全员换装。队伍页的「地图队／塔队」切换固定在上方，页面还能往下捲时边缘有阴影。心法副本任务延到普通 3-08 之后，并标出建议等级。挂机连输会自动退回打得过的关卡。射雕弓、赤焰甲、凌波履、龙渊剑加强。",
-                  "zh_TW":  "修正：試煉塔隊伍分頁的一鍵換裝現在會幫塔隊全員換裝。隊伍頁的「地圖隊／塔隊」切換固定在上方，頁面還能往下捲時邊緣有陰影。心法副本任務延到普通 3-08 之後，並標出建議等級。掛機連輸會自動退回打得過的關卡。射雕弓、赤焰甲、凌波履、龍淵劍加強。",
-                  "en":  "Fixed: Auto Equip on the Tower Party tab now equips the whole Tower Party. The Map Party / Tower Party switch stays at the top, and scrollable pages show a shadow at the edge. The Manual Dungeon quest now comes after Normal 3-08 and shows suggested levels. Idle battles move back to a stage you can win after a losing streak. Four red gear items were strengthened."
+                  "zh":  "修正：试炼塔队伍相关的 9 处（塔队没人时的提示、左右箭头只换塔队的人、塔队战力、塔战里一键换装、精炼与宝石提示含塔队、各页人物列的「塔」标记等）。灵枢图的「＋ － 适配」移到图下方，不再盖住节点。挂机自动退关退过头时会自动往前试回去。调整：强化 +12 起的金币、技能 91 级起的灵气、炼体 41 级起的经验各 +10%（已花掉的不变，炼体等级与进度保留）。",
+                  "zh_TW":  "修正：試煉塔隊伍相關的 9 處（塔隊沒人時的提示、左右箭頭只換塔隊的人、塔隊戰力、塔戰裡一鍵換裝、精煉與寶石提示含塔隊、各頁人物列的「塔」標記等）。靈樞圖的「＋ － 適配」移到圖下方，不再蓋住節點。掛機自動退關退過頭時會自動往前試回去。調整：強化 +12 起的金幣、技能 91 級起的靈氣、煉體 41 級起的經驗各 +10%（已花掉的不變，煉體等級與進度保留）。",
+                  "en":  "Fixed: nine Tower Party issues (empty Tower Party hint, arrows cycle only Tower Party members, Tower Party power, Auto Equip inside tower battles, refine and gem hints include the Tower Party, a Tower tag on character rows, and more). The Spirit Chart + / - / Fit buttons moved below the chart and no longer cover nodes. Idle fallback now probes forward again when it moved back too far. Balance: gold for Enhance +12 and up, Qi for skill level 91 and up, and Body Tempering XP from level 41 are each +10% (nothing already spent changes; Body Tempering level and progress are kept)."
               },
-    "published":  "2026-12-26T14:18:02Z"
+    "published":  "2026-12-27T07:00:21Z"
 }
