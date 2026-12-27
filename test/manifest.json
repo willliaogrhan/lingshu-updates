@@ -1,11 +1,11 @@
 {
     "channel":  "test",
-    "base_version_code":  17101,
-    "patch_version":  6,
-    "display":  "v17.10.2 · 熱更 6",
-    "pck":  "patch_17101_6_2391a3be.pck",
-    "size":  2144312,
-    "sha256":  "2391a3be83f6b6c8ec1d5bfd01863ae3ebe7ec45f666533ad1b6761433b22a19",
+    "base_version_code":  17102,
+    "patch_version":  4,
+    "display":  "v17.10.2 · 熱更 4",
+    "pck":  "patch_17102_4_953328c7.pck",
+    "size":  2099412,
+    "sha256":  "953328c705384008225b04fd5f39ec1fe447165b38bc9093939c253d63c2dce0",
     "save_schema":  2,
     "min_save_schema":  1,
     "rollback_safe":  true,
@@ -18,5 +18,5 @@
                   "zh_TW":  "修正：試煉塔隊伍分頁的一鍵換裝現在會幫塔隊全員換裝。隊伍頁的「地圖隊／塔隊」切換固定在上方，頁面還能往下捲時邊緣有陰影。心法副本任務延到普通 3-08 之後，並標出建議等級。掛機連輸會自動退回打得過的關卡。射雕弓、赤焰甲、凌波履、龍淵劍加強。",
                   "en":  "Fixed: Auto Equip on the Tower Party tab now equips the whole Tower Party. The Map Party / Tower Party switch stays at the top, and scrollable pages show a shadow at the edge. The Manual Dungeon quest now comes after Normal 3-08 and shows suggested levels. Idle battles move back to a stage you can win after a losing streak. Four red gear items were strengthened."
               },
-    "published":  "2026-12-26T14:18:02Z"
+    "published":  "2026-12-26T14:24:32Z"
 }
