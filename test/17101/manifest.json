@@ -1,22 +1,22 @@
 {
     "channel":  "test",
     "base_version_code":  17101,
-    "patch_version":  7,
-    "display":  "v17.10.2 · 熱更 7",
-    "pck":  "patch_17101_7_45c7c751.pck",
-    "size":  2312200,
-    "sha256":  "45c7c751c88bc6fc19023580c812bf23cfbba806979f20a0be268f7b1bded709",
+    "patch_version":  8,
+    "display":  "v17.10.2 · 熱更 8",
+    "pck":  "patch_17101_8_5f46ed26.pck",
+    "size":  2361924,
+    "sha256":  "5f46ed263b64f39da7ccd4b7bef51a631fae33e75c8010b09d60f792c72ae13a",
     "save_schema":  2,
     "min_save_schema":  1,
-    "rollback_safe":  true,
+    "rollback_safe":  false,
     "has_scripts":  true,
     "revoked":  [
 
                 ],
     "notes":  {
-                  "zh":  "修正：试炼塔队伍相关的 9 处（塔队没人时的提示、左右箭头只换塔队的人、塔队战力、塔战里一键换装、精炼与宝石提示含塔队、各页人物列的「塔」标记等）。灵枢图的「＋ － 适配」移到图下方，不再盖住节点。挂机自动退关退过头时会自动往前试回去。调整：强化 +12 起的金币、技能 91 级起的灵气、炼体 41 级起的经验各 +10%（已花掉的不变，炼体等级与进度保留）。",
-                  "zh_TW":  "修正：試煉塔隊伍相關的 9 處（塔隊沒人時的提示、左右箭頭只換塔隊的人、塔隊戰力、塔戰裡一鍵換裝、精煉與寶石提示含塔隊、各頁人物列的「塔」標記等）。靈樞圖的「＋ － 適配」移到圖下方，不再蓋住節點。掛機自動退關退過頭時會自動往前試回去。調整：強化 +12 起的金幣、技能 91 級起的靈氣、煉體 41 級起的經驗各 +10%（已花掉的不變，煉體等級與進度保留）。",
-                  "en":  "Fixed: nine Tower Party issues (empty Tower Party hint, arrows cycle only Tower Party members, Tower Party power, Auto Equip inside tower battles, refine and gem hints include the Tower Party, a Tower tag on character rows, and more). The Spirit Chart + / - / Fit buttons moved below the chart and no longer cover nodes. Idle fallback now probes forward again when it moved back too far. Balance: gold for Enhance +12 and up, Qi for skill level 91 and up, and Body Tempering XP from level 41 are each +10% (nothing already spent changes; Body Tempering level and progress are kept)."
+                  "zh":  "丹药：越后面开放的一品丹经验越高（每颗 +10／+15／+20／+36／+42／+55），二品丹 +45，三品丹 +120，炼丹房的丹方上会写出各自的炼体经验。二品、三品丹每颗要多一株珍宝阁卖的药材（血灵芝／紫金参），是花金币换更快的炼体。炼体每级需要的经验重新调整；旧存档的炼体等级不会降，这一级的进度按比例保留，背包里的丹直接按新经验算。画面：提示改成跑马灯，显示在上方任务的位置，不再占位置、不再把页面往下推；战报「事件」只记录事件。上方任务的位置固定，任务文字更换时页面不再上下移动；修炼室的分页和人物列固定在上方；英文战斗页的波次数字固定宽。调整：炼狱第 8 章第 1～9 关敌人生命 +15%（第 10 关首领关不变）。",
+                  "zh_TW":  "丹藥：越後面開放的一品丹經驗越高（每顆 +10／+15／+20／+36／+42／+55），二品丹 +45，三品丹 +120，煉丹房的丹方上會寫出各自的煉體經驗。二品、三品丹每顆要多一株珍寶閣賣的藥材（血靈芝／紫金參），是花金幣換更快的煉體。煉體每級需要的經驗重新調整；舊存檔的煉體等級不會降，這一級的進度按比例保留，背包裡的丹直接按新經驗算。畫面：提示改成跑馬燈，顯示在上方任務的位置，不再佔位置、不再把頁面往下推；戰報「事件」只記錄事件。上方任務的位置固定，任務文字更換時頁面不再上下移動；修煉室的分頁和人物列固定在上方；英文戰鬥頁的波次數字固定寬。調整：煉獄第 8 章第 1～9 關敵人生命 +15%（第 10 關首領關不變）。",
+                  "en":  "Pills: Tier I pills now give more Body Tempering EXP in later stages (+10 / +15 / +20 / +36 / +42 / +55 per pill); Tier II gives +45 and Tier III gives +120. Each Pill Recipe in the Alchemy Lab shows its own EXP. Tier II and Tier III pills need 1 extra Herb sold in the Treasure Pavilion (Blood Reishi / Purple Gold Ginseng) per pill: you spend Gold for faster Body Tempering. The EXP needed per Body Tempering level was adjusted. On existing saves your Body Tempering level never drops, progress within the level is kept in proportion, and pills already in your Bag use the new EXP. UI: tips now scroll in one line over the quest line at the top, so they no longer push the page down; the Battle Log Events tab records events only. The quest line has a fixed height, the Training Hall keeps its tabs and Hero row at the top while you scroll, and the wave number in battle has a fixed width. Balance: enemies in Purgatory Chapter 8, Stages 1-9 have +15% HP (the Stage 10 Boss stage is unchanged)."
               },
-    "published":  "2026-12-27T07:00:21Z"
+    "published":  "2026-12-28T20:35:45Z"
 }
