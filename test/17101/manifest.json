@@ -1,22 +1,22 @@
 {
     "channel":  "test",
     "base_version_code":  17101,
-    "patch_version":  8,
-    "display":  "v17.10.2 · 熱更 8",
-    "pck":  "patch_17101_8_5f46ed26.pck",
-    "size":  2361924,
-    "sha256":  "5f46ed263b64f39da7ccd4b7bef51a631fae33e75c8010b09d60f792c72ae13a",
+    "patch_version":  9,
+    "display":  "v17.10.2 · 熱更 9",
+    "pck":  "patch_17101_9_74897793.pck",
+    "size":  2414524,
+    "sha256":  "7489779350e8dccab48b07fd26642d3e13a12f2b0b6bb65fa1136328cafdce33",
     "save_schema":  2,
     "min_save_schema":  1,
-    "rollback_safe":  false,
+    "rollback_safe":  true,
     "has_scripts":  true,
     "revoked":  [
 
                 ],
     "notes":  {
-                  "zh":  "丹药：越后面开放的一品丹经验越高（每颗 +10／+15／+20／+36／+42／+55），二品丹 +45，三品丹 +120，炼丹房的丹方上会写出各自的炼体经验。二品、三品丹每颗要多一株珍宝阁卖的药材（血灵芝／紫金参），是花金币换更快的炼体。炼体每级需要的经验重新调整；旧存档的炼体等级不会降，这一级的进度按比例保留，背包里的丹直接按新经验算。画面：提示改成跑马灯，显示在上方任务的位置，不再占位置、不再把页面往下推；战报「事件」只记录事件。上方任务的位置固定，任务文字更换时页面不再上下移动；修炼室的分页和人物列固定在上方；英文战斗页的波次数字固定宽。调整：炼狱第 8 章第 1～9 关敌人生命 +15%（第 10 关首领关不变）。",
-                  "zh_TW":  "丹藥：越後面開放的一品丹經驗越高（每顆 +10／+15／+20／+36／+42／+55），二品丹 +45，三品丹 +120，煉丹房的丹方上會寫出各自的煉體經驗。二品、三品丹每顆要多一株珍寶閣賣的藥材（血靈芝／紫金參），是花金幣換更快的煉體。煉體每級需要的經驗重新調整；舊存檔的煉體等級不會降，這一級的進度按比例保留，背包裡的丹直接按新經驗算。畫面：提示改成跑馬燈，顯示在上方任務的位置，不再佔位置、不再把頁面往下推；戰報「事件」只記錄事件。上方任務的位置固定，任務文字更換時頁面不再上下移動；修煉室的分頁和人物列固定在上方；英文戰鬥頁的波次數字固定寬。調整：煉獄第 8 章第 1～9 關敵人生命 +15%（第 10 關首領關不變）。",
-                  "en":  "Pills: Tier I pills now give more Body Tempering EXP in later stages (+10 / +15 / +20 / +36 / +42 / +55 per pill); Tier II gives +45 and Tier III gives +120. Each Pill Recipe in the Alchemy Lab shows its own EXP. Tier II and Tier III pills need 1 extra Herb sold in the Treasure Pavilion (Blood Reishi / Purple Gold Ginseng) per pill: you spend Gold for faster Body Tempering. The EXP needed per Body Tempering level was adjusted. On existing saves your Body Tempering level never drops, progress within the level is kept in proportion, and pills already in your Bag use the new EXP. UI: tips now scroll in one line over the quest line at the top, so they no longer push the page down; the Battle Log Events tab records events only. The quest line has a fixed height, the Training Hall keeps its tabs and Hero row at the top while you scroll, and the wave number in battle has a fixed width. Balance: enemies in Purgatory Chapter 8, Stages 1-9 have +15% HP (the Stage 10 Boss stage is unchanged)."
+                  "zh":  "换装备：换装备时每件装备直接显示特殊效果、套装件数的变化、已镶的宝石和锁定，不用一件一件点开看。战报：掉落红色装备时会写出它的特殊效果。提示：没有上方任务时，提示固定显示在页面最上面的一条里，底色不透明，不再盖住分页和按钮，页面也不会上下移动。属性：防御分页的「受到伤害」改为「受到伤害减少」，各种减少和机率的数值前面不再显示「+」，镇山两项加上生效条件。",
+                  "zh_TW":  "換裝備：換裝備時每件裝備直接顯示特殊效果、套裝件數的變化、已鑲的寶石和鎖定，不用一件一件點開看。戰報：掉落紅色裝備時會寫出它的特殊效果。提示：沒有上方任務時，提示固定顯示在頁面最上面的一條裡，底色不透明，不再蓋住分頁和按鈕，頁面也不會上下移動。屬性：防禦分頁的「受到傷害」改為「受到傷害減少」，各種減少和機率的數值前面不再顯示「+」，鎮山兩項加上生效條件。",
+                  "en":  "Gear: when you change gear, each item now shows its special effect, the change in set pieces, its socketed gems and its lock right on the list, so you no longer need to open items one by one. Battle Log: red gear drops now show their special effect. Tips: when there is no quest line at the top, tips appear in a fixed bar at the top of the page with a dark background, so they no longer cover tabs or buttons and the page does not move. Stats: on the Defense tab, the DMG taken row is now Damage Taken Reduced, reduction and chance values no longer show a plus sign, and the two Mountain rows state when they apply."
               },
-    "published":  "2026-12-28T20:35:45Z"
+    "published":  "2026-12-30T04:17:50Z"
 }
