@@ -1,11 +1,11 @@
 {
     "channel":  "test",
     "base_version_code":  17102,
-    "patch_version":  9,
-    "display":  "v17.10.2 · 熱更 9",
-    "pck":  "patch_17102_9_23290911.pck",
-    "size":  2919652,
-    "sha256":  "2329091186e0f748dd17b23a00a5001768db1e6bcc4db37942b2eb0bcea287e1",
+    "patch_version":  11,
+    "display":  "v17.10.2 · 熱更 11",
+    "pck":  "patch_17102_11_3fe548d7.pck",
+    "size":  2976348,
+    "sha256":  "3fe548d7941384961be2390343d0ed3bed9e96051bae950edc78ae568a32be78",
     "save_schema":  2,
     "min_save_schema":  1,
     "rollback_safe":  true,
@@ -14,9 +14,9 @@
 
                 ],
     "notes":  {
-                  "zh":  "红装特效：属性页新增「红装特效」一栏，写出身上生效中的特效和目前的数值；穿上就固定生效的特效，直接算进属性页的数字。战力、换装的箭头与一键换装目前还没有把红装特效算进去，画面上会写明；特效在战斗里一直是照常生效的。换装：换上装备时，原本那件的宝石会自动移过去，其余的退回背包，手动换装和一键换装都一样。显示：窄屏幕上天玑阁的引导提示不再盖住任务。",
-                  "zh_TW":  "紅裝特效：屬性頁新增「紅裝特效」一欄，寫出身上生效中的特效和目前的數值；穿上就固定生效的特效，直接算進屬性頁的數字。戰力、換裝的箭頭與一鍵換裝目前還沒有把紅裝特效算進去，畫面上會寫明；特效在戰鬥裡一直是照常生效的。換裝：換上裝備時，原本那件的寶石會自動移過去，其餘的退回背包，手動換裝和一鍵換裝都一樣。顯示：窄螢幕上天璣閣的引導提示不再蓋住任務。",
-                  "en":  "Red gear effects: the Stats page has a new \u0027Red Gear Special Effects\u0027 section that shows each active effect on the character and its current value, and effects that are always active are now included in the numbers on the Stats page. Power, the swap arrows and Auto Equip do not count red gear special effects yet; the effects have always worked in battle. Swapping gear: gems in the old piece now move to the new one automatically, and any that do not fit return to the Bag, both when you swap by hand and with Auto Equip. Display: on narrow screens the Star Pavilion guide no longer covers the quests."
+                  "zh":  "心法：拿到第一本心法书，会自动点亮。旧存档：背包里有书、还没点亮的心法，读档时自动补点亮，每种用掉 1 本。心法页：可以升级的心法会写「可升级」，也可以用「一键升级」一次升完。心法、灵枢图、辅修：攻击、生命、防御加成的说明，改成实际会加到人物身上的数字。这部分只改显示，实际效果不变。",
+                  "zh_TW":  "心法：拿到第一本心法書，會自動點亮。舊存檔：背包裡有書、還沒點亮的心法，讀檔時自動補點亮，每種用掉 1 本。心法頁：可以升級的心法會寫「可升級」，也可以用「一鍵升級」一次升完。心法、靈樞圖、輔修：攻擊、生命、防禦加成的說明，改成實際會加到人物身上的數字。這部分只改顯示，實際效果不變。",
+                  "en":  "Manuals: the first copy of a Manual you get now unlocks it automatically. Old saves: Manuals in your Bag that are not unlocked yet are now unlocked automatically, using 1 copy of each. Manual page: Manuals you can level up now show \u0027Ready\u0027, and \u0027Upgrade All\u0027 upgrades them all at once. Manuals, Spirit Chart and Minor Arts: ATK, HP and DEF bonus text now shows the actual amount your heroes receive. This is a display change only; actual effects are the same."
               },
-    "published":  "2026-12-31T09:10:55Z"
+    "published":  "2026-12-31T13:23:22Z"
 }
