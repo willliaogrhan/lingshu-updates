@@ -1,11 +1,11 @@
 {
     "channel":  "test",
     "base_version_code":  17102,
-    "patch_version":  8,
-    "display":  "v17.10.2 · 熱更 8",
-    "pck":  "patch_17102_8_465099bd.pck",
-    "size":  2874876,
-    "sha256":  "465099bd75fef4960dd8221318e4ce24fa3b6e530eb4fb5fdd96978e582a4ee5",
+    "patch_version":  9,
+    "display":  "v17.10.2 · 熱更 9",
+    "pck":  "patch_17102_9_23290911.pck",
+    "size":  2919652,
+    "sha256":  "2329091186e0f748dd17b23a00a5001768db1e6bcc4db37942b2eb0bcea287e1",
     "save_schema":  2,
     "min_save_schema":  1,
     "rollback_safe":  true,
@@ -14,9 +14,9 @@
 
                 ],
     "notes":  {
-                  "zh":  "确认：卖珍宝、丹药全部出售、解除套装、功勋兑换、塔积分兑换、红色装备兑换，按下去会先问一次再执行。属性：「暴击伤害」改叫「暴击倍率」，加成写成「暴击倍率 +0.1」，面板显示「×1.66」；闪避加成写成「闪避值 +0.03」。防御分页只列一直有效的减伤，有条件才生效的收进旁边的「?」说明。说明：强化花费、打造品质机率、寒髓与熔心髓的价格等说明改成和实际一致。显示：背包里整万的数量不再被切掉；矮屏幕上精炼对比、提示条不再被挡住。",
-                  "zh_TW":  "確認：賣珍寶、丹藥全部出售、解除套裝、功勳兌換、塔積分兌換、紅色裝備兌換，按下去會先問一次再執行。屬性：「暴擊傷害」改叫「暴擊倍率」，加成寫成「暴擊倍率 +0.1」，面板顯示「×1.66」；閃避加成寫成「閃避值 +0.03」。防禦分頁只列一直有效的減傷，有條件才生效的收進旁邊的「?」說明。說明：強化花費、打造品質機率、寒髓與熔心髓的價格等說明改成和實際一致。顯示：背包裡整萬的數量不再被切掉；矮螢幕上精煉對比、提示條不再被擋住。",
-                  "en":  "Confirmations: selling treasures, selling all pills, unbinding a set, Merit exchange, Tower Point exchange and red gear exchange now ask once before they go through. Stats: \u0027Crit DMG\u0027 is now \u0027Crit Mult\u0027; bonuses read \u0027Crit Mult +0.1\u0027 and the panel shows \u0027x1.66\u0027. Dodge bonuses read \u0027Dodge +0.03\u0027. The Defense tab lists only always-on damage reduction; conditional ones are in the \u0027?\u0027 note beside it. Descriptions: enhance costs, forge quality odds and several prices now match the real values. Display: item counts in the bag are no longer cut off; on short screens the refine comparison and the notice bar are no longer covered."
+                  "zh":  "红装特效：属性页新增「红装特效」一栏，写出身上生效中的特效和目前的数值；穿上就固定生效的特效，直接算进属性页的数字。战力、换装的箭头与一键换装目前还没有把红装特效算进去，画面上会写明；特效在战斗里一直是照常生效的。换装：换上装备时，原本那件的宝石会自动移过去，其余的退回背包，手动换装和一键换装都一样。显示：窄屏幕上天玑阁的引导提示不再盖住任务。",
+                  "zh_TW":  "紅裝特效：屬性頁新增「紅裝特效」一欄，寫出身上生效中的特效和目前的數值；穿上就固定生效的特效，直接算進屬性頁的數字。戰力、換裝的箭頭與一鍵換裝目前還沒有把紅裝特效算進去，畫面上會寫明；特效在戰鬥裡一直是照常生效的。換裝：換上裝備時，原本那件的寶石會自動移過去，其餘的退回背包，手動換裝和一鍵換裝都一樣。顯示：窄螢幕上天璣閣的引導提示不再蓋住任務。",
+                  "en":  "Red gear effects: the Stats page has a new \u0027Red Gear Special Effects\u0027 section that shows each active effect on the character and its current value, and effects that are always active are now included in the numbers on the Stats page. Power, the swap arrows and Auto Equip do not count red gear special effects yet; the effects have always worked in battle. Swapping gear: gems in the old piece now move to the new one automatically, and any that do not fit return to the Bag, both when you swap by hand and with Auto Equip. Display: on narrow screens the Star Pavilion guide no longer covers the quests."
               },
-    "published":  "2026-12-30T12:08:20Z"
+    "published":  "2026-12-31T09:10:55Z"
 }
