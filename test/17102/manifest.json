@@ -1,22 +1,20 @@
 {
-    "channel":  "test",
-    "base_version_code":  17102,
-    "patch_version":  17,
-    "display":  "v17.10.2 · 熱更 17",
-    "pck":  "patch_17102_17_e2c57ed5.pck",
-    "size":  4001736,
-    "sha256":  "e2c57ed5c4bd671650b671339882ba06c4ec29cb919c627a2b27188999593f55",
-    "save_schema":  3,
-    "min_save_schema":  1,
-    "rollback_safe":  true,
-    "has_scripts":  true,
-    "revoked":  [
-
-                ],
-    "notes":  {
-                  "zh":  "修正秘宝详情超出屏幕、文字挤成一字一行。修正宝石镶嵌页按钮过大。底部按钮换页变快。",
-                  "zh_TW":  "修正秘寶詳情超出螢幕、文字擠成一字一行。修正寶石鑲嵌頁按鈕過大。底部按鈕換頁變快。",
-                  "en":  "Fixed Relic details running off the screen and squeezing text into one letter per line. Fixed oversized buttons on the Gem page. The bottom buttons now switch pages faster."
-              },
-    "published":  "2027-01-01T08:03:32Z"
+  "channel": "test",
+  "base_version_code": 17102,
+  "patch_version": 18,
+  "display": "v17.10.2 · 熱更 18",
+  "pck": "patch_17102_18_d32df295.pck",
+  "size": 4215832,
+  "sha256": "d32df295a615221d295588c6ff9bd96b47a736db5d0610cb1beffff42540ee05",
+  "save_schema": 3,
+  "min_save_schema": 1,
+  "rollback_safe": true,
+  "has_scripts": true,
+  "revoked": [],
+  "notes": {
+    "zh_TW": "【操作更好用】\n・套裝石可以直接鑲：在背包點套裝石，按「鑲到裝備 ›」，選人物和部位就好。\n・換掉別的套裝前，會寫清楚要用哪張解套符、會失去什麼效果；沒有解套符可以當場買。\n・裝備、秘寶、寶石、套裝石、強化石的圖示，左上角都用羅馬數字標出等級。\n・寶石鑲嵌頁改版：三個孔和背包寶石在同一頁，點寶石就鑲。\n・換裝清單一頁能看到更多裝備；「一鍵換裝」先列出要換哪些、花多少，不想換的可以點掉。\n・隊伍第一格標示「前排 小怪先打」；前排太早倒下而打輸時，會提醒你換位置。\n・門客滿員時，可以用「換掉一位門客」直接招新的，不必先回去解僱。\n・「自動招募」離線也會跑：每 3 小時一輪，會花金幣，最多算到離線收益的時數上限。\n・自動招募多一個開關「滿員時，換掉沒派駐且品質較低的」，預設關閉。\n・多餘的秘寶可以分解成塔積分，有單件、一鍵、自動三種；穿著的不分解，每個人最高一階的會留 2 件。\n・補上多處英文和繁體中文漏翻的文字。\n\n【數值調整】\n・煉丹變快，經驗也變多：一品 30 秒變 15 秒、經驗 20 變 30；二品 40 秒變 20 秒、經驗 45 變 60；三品 60 秒變 30 秒、經驗 120 變 160。\n・煉丹用的血靈芝、紫金參更便宜：珍寶閣的金幣價減半（30 變 15、80 變 40），試煉塔積分商店每份從 50 株變 100 株。\n・總戰力改了算法，數字會變，實際強度沒有變。\n・門客堂每升一級，門客上限從多 1 位改成多 2 位。\n・試煉塔「困難」掛機得到的塔積分提高，不再比普通 100 層少。\n・射鵰弓加強：持續傷害加成從 16%～40% 提高到 40%～100%，直接傷害從少 5% 改成少 2%。",
+    "zh": "【操作更好用】\n・套装石可以直接镶：在背包点套装石，按「镶到装备 ›」，选人物和部位就好。\n・换掉别的套装前，会写清楚要用哪张解套符、会失去什么效果；没有解套符可以当场买。\n・装备、秘宝、宝石、套装石、强化石的图标，左上角都用罗马数字标出等级。\n・宝石镶嵌页改版：三个孔和背包宝石在同一页，点宝石就镶。\n・换装清单一页能看到更多装备；「一键换装」先列出要换哪些、花多少，不想换的可以点掉。\n・队伍第一格标示「前排 小怪先打」；前排太早倒下而打输时，会提醒你换位置。\n・门客满员时，可以用「换掉一位门客」直接招新的，不必先回去解雇。\n・「自动招募」离线也会跑：每 3 小时一轮，会花金币，最多算到离线收益的时数上限。\n・自动招募多一个开关「满员时，换掉没派驻且品质较低的」，默认关闭。\n・多余的秘宝可以分解成塔积分，有单件、一键、自动三种；穿着的不分解，每个人最高一阶的会留 2 件。\n・补上多处英文和繁体中文漏翻的文字。\n\n【数值调整】\n・炼丹变快，经验也变多：一品 30 秒变 15 秒、经验 20 变 30；二品 40 秒变 20 秒、经验 45 变 60；三品 60 秒变 30 秒、经验 120 变 160。\n・炼丹用的血灵芝、紫金参更便宜：珍宝阁的金币价减半（30 变 15、80 变 40），试炼塔积分商店每份从 50 株变 100 株。\n・总战力改了算法，数字会变，实际强度没有变。\n・门客堂每升一级，门客上限从多 1 位改成多 2 位。\n・试炼塔「困难」挂机得到的塔积分提高，不再比普通 100 层少。\n・射雕弓加强：持续伤害加成从 16%～40% 提高到 40%～100%，直接伤害从少 5% 改成少 2%。",
+    "en": "[Easier to use]\n- Socket Set Stones directly: tap one in your Bag, choose \"Socket to Gear ›\", then pick a Hero and a slot.\n- Before you replace another set, you see which Unbind Charm it uses and which bonus you lose. If you have no charm, you can buy one right there.\n- Gear, Relics, Gems, Set Stones and Enhance Stones now show their tier as a Roman numeral in the top-left corner.\n- New Gem page: all three sockets and your gems are on one screen. Tap a gem to socket it.\n- The gear list fits more items on screen. \"Auto Equip\" lists every change and its cost first, and you can tap any item to skip it.\n- The first party slot is marked \"Mobs' target\". If you lose because your front Hero fell early, you get a tip to swap positions.\n- When your Retainers are full, use \"Replace a Retainer\" to recruit a new one without dismissing someone first.\n- \"Auto-Recruit\" also runs while you are offline: one round every 3 hours. It spends Gold and counts up to your offline time limit.\n- Auto-Recruit has a new switch, \"When full, replace unassigned Retainers of lower quality\". It is off by default.\n- Salvage spare Relics for Tower Points: one at a time, all at once, or automatically. Equipped Relics are never salvaged, and 2 of each Hero's highest tier are kept.\n- Filled in missing English and Traditional Chinese text.\n\n[Balance]\n- Pills are faster and give more EXP. Tier I: 30 to 15 seconds, 20 to 30 EXP. Tier II: 40 to 20 seconds, 45 to 60 EXP. Tier III: 60 to 30 seconds, 120 to 160 EXP.\n- Blood Reishi and Purple Gold Ginseng, used for Pills, are cheaper: the Gold price in the Treasure Pavilion is halved (30 to 15 and 80 to 40), and the Trial Tower Points shop now gives 100 per purchase instead of 50.\n- Total Power uses a new formula. The number changes, but your actual strength does not.\n- Each Retainer Hall level now raises the Retainer cap by 2 instead of 1.\n- Trial Tower on \"Hard\" gives more Tower Points while idle, and no longer less than Normal Floor 100.\n- Eaglehunter Bow is stronger: its Damage Over Time bonus goes from 16%-40% to 40%-100%, and its direct DMG penalty from 5% to 2%."
+  },
+  "published": "2027-01-01T12:11:30Z"
 }
