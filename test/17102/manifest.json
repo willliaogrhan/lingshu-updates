@@ -1,11 +1,11 @@
 {
     "channel":  "test",
     "base_version_code":  17102,
-    "patch_version":  16,
-    "display":  "v17.10.2 · 熱更 16",
-    "pck":  "patch_17102_16_57e79f78.pck",
-    "size":  4001432,
-    "sha256":  "57e79f7843a9fa718802bb2d78123b5c3a9c429155ef014d586f34bb69bfdf27",
+    "patch_version":  17,
+    "display":  "v17.10.2 · 熱更 17",
+    "pck":  "patch_17102_17_e2c57ed5.pck",
+    "size":  4001736,
+    "sha256":  "e2c57ed5c4bd671650b671339882ba06c4ec29cb919c627a2b27188999593f55",
     "save_schema":  3,
     "min_save_schema":  1,
     "rollback_safe":  true,
@@ -14,9 +14,9 @@
 
                 ],
     "notes":  {
-                  "zh":  "副本会一直打到票用完，关掉游戏也接着打，战报看得到这次副本的累计。队伍页改成五个分页：装备、心法、灵枢图、技能、属性。提示不再盖住按钮和文字。",
-                  "zh_TW":  "副本會一直打到票用完，關掉遊戲也接著打，戰報看得到這次副本的累計。隊伍頁改成五個分頁：裝備、心法、靈樞圖、技能、屬性。提示不再蓋住按鈕和文字。",
-                  "en":  "Dungeon runs keep going until your tickets run out, even while the game is closed, and the log shows what the run has earned so far. The Party page now has five tabs: Gear, Manual, Chart, Skills, Stats. Pop-ups no longer cover buttons or text."
+                  "zh":  "修正秘宝详情超出屏幕、文字挤成一字一行。修正宝石镶嵌页按钮过大。底部按钮换页变快。",
+                  "zh_TW":  "修正秘寶詳情超出螢幕、文字擠成一字一行。修正寶石鑲嵌頁按鈕過大。底部按鈕換頁變快。",
+                  "en":  "Fixed Relic details running off the screen and squeezing text into one letter per line. Fixed oversized buttons on the Gem page. The bottom buttons now switch pages faster."
               },
-    "published":  "2027-01-01T06:21:41Z"
+    "published":  "2027-01-01T08:03:32Z"
 }
