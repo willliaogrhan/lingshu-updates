@@ -1,22 +1,22 @@
 {
     "channel":  "test",
     "base_version_code":  17102,
-    "patch_version":  11,
-    "display":  "v17.10.2 · 熱更 11",
-    "pck":  "patch_17102_11_3fe548d7.pck",
-    "size":  2976348,
-    "sha256":  "3fe548d7941384961be2390343d0ed3bed9e96051bae950edc78ae568a32be78",
-    "save_schema":  2,
+    "patch_version":  12,
+    "display":  "v17.10.2 · 熱更 12",
+    "pck":  "patch_17102_12_bd40ce5b.pck",
+    "size":  3878476,
+    "sha256":  "bd40ce5b444e6db3017815057df784960152b3f5d3035ea634862e46a60d3240",
+    "save_schema":  3,
     "min_save_schema":  1,
-    "rollback_safe":  true,
+    "rollback_safe":  false,
     "has_scripts":  true,
     "revoked":  [
 
                 ],
     "notes":  {
-                  "zh":  "心法：拿到第一本心法书，会自动点亮。旧存档：背包里有书、还没点亮的心法，读档时自动补点亮，每种用掉 1 本。心法页：可以升级的心法会写「可升级」，也可以用「一键升级」一次升完。心法、灵枢图、辅修：攻击、生命、防御加成的说明，改成实际会加到人物身上的数字。这部分只改显示，实际效果不变。",
-                  "zh_TW":  "心法：拿到第一本心法書，會自動點亮。舊存檔：背包裡有書、還沒點亮的心法，讀檔時自動補點亮，每種用掉 1 本。心法頁：可以升級的心法會寫「可升級」，也可以用「一鍵升級」一次升完。心法、靈樞圖、輔修：攻擊、生命、防禦加成的說明，改成實際會加到人物身上的數字。這部分只改顯示，實際效果不變。",
-                  "en":  "Manuals: the first copy of a Manual you get now unlocks it automatically. Old saves: Manuals in your Bag that are not unlocked yet are now unlocked automatically, using 1 copy of each. Manual page: Manuals you can level up now show \u0027Ready\u0027, and \u0027Upgrade All\u0027 upgrades them all at once. Manuals, Spirit Chart and Minor Arts: ATK, HP and DEF bonus text now shows the actual amount your heroes receive. This is a display change only; actual effects are the same."
+                  "zh":  "经脉改成六条：守元、破军、蓄锋、开山、回春、御风。每人同时放两条，可以存三套方案；经验够了自动升档。丹药跟着改成六类，每类涨自己那条经脉，炼体照样一起涨。旧丹药和药材会自动换成新的，总经验不减。技能、辅修、炼体的等级数字变小了，加成没有变少。除了护符，每个部位只能镶两种宝石，已经镶好的照样有效；新增暴击倍率宝石。试炼塔的积分商店可以换套装碎片、副本门票和药材。更新后第一次进游戏会显示「这次更新改了什么」，可以看到每个人更新前后的数字。",
+                  "zh_TW":  "經脈改成六條：守元、破軍、蓄鋒、開山、回春、御風。每人同時放兩條，可以存三套方案；經驗夠了自動升檔。丹藥跟著改成六類，每類漲自己那條經脈，煉體照樣一起漲。舊丹藥和藥材會自動換成新的，總經驗不減。技能、輔修、煉體的等級數字變小了，加成沒有變少。除了護符，每個部位只能鑲兩種寶石，已經鑲好的照樣有效；新增暴擊倍率寶石。試煉塔的積分商店可以換套裝碎片、副本門票和藥材。更新後第一次進遊戲會顯示「這次更新改了什麼」，可以看到每個人更新前後的數字。",
+                  "en":  "There are now six Meridians: Guardian, Armybreak, Sharpened Edge, Mountainsplit, Rejuvenation and Windrider. Each character uses two at a time and can save three plans. They rank up on their own once they have enough EXP. Pills now come in six kinds. Each kind raises its own Meridian, and Body Tempering still goes up too. Old pills and herbs are swapped for new ones with no EXP lost. Skill, Minor Arts and Body Tempering levels are smaller numbers now, but the bonuses are not lower. Except for Amulets, each gear slot takes only two kinds of gems. Gems already set still work. New gem: Crit Mult Gem. The Trial Tower Points shop now has set shards, dungeon tickets and herbs. The first time you enter the game after the update, \u0027What Changed in This Update\u0027 shows each character\u0027s numbers before and after."
               },
-    "published":  "2026-12-31T13:23:22Z"
+    "published":  "2026-12-31T23:53:07Z"
 }
