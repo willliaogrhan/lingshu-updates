@@ -1,22 +1,22 @@
 {
     "channel":  "test",
     "base_version_code":  17101,
-    "patch_version":  14,
-    "display":  "v17.10.2 · 熱更 14",
-    "pck":  "patch_17101_14_9e1ee2a4.pck",
-    "size":  3894200,
-    "sha256":  "9e1ee2a4bb03b9059d0ff113e979ebc2e501395814bfd4ba8d4d10134adcfb09",
+    "patch_version":  16,
+    "display":  "v17.10.2 · 熱更 16",
+    "pck":  "patch_17101_16_3b010b9e.pck",
+    "size":  4017156,
+    "sha256":  "3b010b9e010d49532f92b0f0447a62c701ded4d27583caf67c3fc36408cb91ba",
     "save_schema":  3,
     "min_save_schema":  1,
-    "rollback_safe":  false,
+    "rollback_safe":  true,
     "has_scripts":  true,
     "revoked":  [
 
                 ],
     "notes":  {
-                  "zh":  "经脉改成六条：守元、破军、蓄锋、开山、回春、御风。每人同时放两条，可以存三套方案；经验够了自动升档。丹药跟着改成六类，每类涨自己那条经脉，炼体照样一起涨。旧丹药和药材会自动换成新的，总经验不减。技能、辅修、炼体的等级数字变小了，加成没有变少。除了护符，每个部位只能镶两种宝石，已经镶好的照样有效；新增暴击倍率宝石。试炼塔的积分商店可以换套装碎片、副本门票和药材。更新后第一次进游戏会显示「这次更新改了什么」，可以看到每个人更新前后的数字。",
-                  "zh_TW":  "經脈改成六條：守元、破軍、蓄鋒、開山、回春、御風。每人同時放兩條，可以存三套方案；經驗夠了自動升檔。丹藥跟著改成六類，每類漲自己那條經脈，煉體照樣一起漲。舊丹藥和藥材會自動換成新的，總經驗不減。技能、輔修、煉體的等級數字變小了，加成沒有變少。除了護符，每個部位只能鑲兩種寶石，已經鑲好的照樣有效；新增暴擊倍率寶石。試煉塔的積分商店可以換套裝碎片、副本門票和藥材。更新後第一次進遊戲會顯示「這次更新改了什麼」，可以看到每個人更新前後的數字。",
-                  "en":  "There are now six Meridians: Guardian, Armybreak, Sharpened Edge, Mountainsplit, Rejuvenation and Windrider. Each character uses two at a time and can save three plans. They rank up on their own once they have enough EXP. Pills now come in six kinds. Each kind raises its own Meridian, and Body Tempering still goes up too. Old pills and herbs are swapped for new ones with no EXP lost. Skill, Minor Arts and Body Tempering levels are smaller numbers now, but the bonuses are not lower. Except for Amulets, each gear slot takes only two kinds of gems. Gems already set still work. New gem: Crit Mult Gem. The Trial Tower Points shop now has set shards, dungeon tickets and herbs. The first time you enter the game after the update, \u0027What Changed in This Update\u0027 shows each character\u0027s numbers before and after."
+                  "zh":  "副本会一直打到票用完，关掉游戏也接着打，战报看得到这次副本的累计。队伍页改成五个分页：装备、心法、灵枢图、技能、属性。提示不再盖住按钮和文字。",
+                  "zh_TW":  "副本會一直打到票用完，關掉遊戲也接著打，戰報看得到這次副本的累計。隊伍頁改成五個分頁：裝備、心法、靈樞圖、技能、屬性。提示不再蓋住按鈕和文字。",
+                  "en":  "Dungeon runs keep going until your tickets run out, even while the game is closed, and the log shows what the run has earned so far. The Party page now has five tabs: Gear, Manual, Chart, Skills, Stats. Pop-ups no longer cover buttons or text."
               },
-    "published":  "2026-12-31T23:53:13Z"
+    "published":  "2027-01-01T06:21:41Z"
 }
