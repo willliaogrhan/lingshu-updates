@@ -1,11 +1,11 @@
 {
     "channel":  "test",
     "base_version_code":  17101,
-    "patch_version":  19,
-    "display":  "v17.10.2 · 熱更 19",
-    "pck":  "patch_17101_19_c36216b3.pck",
-    "size":  4250644,
-    "sha256":  "c36216b3e0dd61538436cc34c7f8014a290dc9d7a6c2790bd8c95ce7674b2b2c",
+    "patch_version":  20,
+    "display":  "v17.10.2 · 熱更 20",
+    "pck":  "patch_17101_20_6f7648cb.pck",
+    "size":  4373752,
+    "sha256":  "6f7648cb84e8e8c43cf8d7804f9126c74a6a7ad8dbdb6825afe9773e0b0303bc",
     "save_schema":  3,
     "min_save_schema":  1,
     "rollback_safe":  true,
@@ -14,9 +14,9 @@
 
                 ],
     "notes":  {
-                  "zh":  "【操作更好用】\n・宝石镶嵌页修正：三个孔对齐，背包宝石一次看到更多；等级角标不再压住图标。\n・秘宝详情会写出镶了什么套装石；套装件数会列出是哪几个部位。\n・套装页的「解套」可以选要解除哪一个部位，确认前会写出少掉什么效果。\n\n【说明】\n・总战力从热更 18 起换了新算法，把暴击倍率和红装特效算进来，所以同样的装备数字会比以前高，这不是实力突然变强。",
-                  "zh_TW":  "【操作更好用】\n・寶石鑲嵌頁修正：三個孔對齊，背包寶石一次看到更多；等級角標不再壓住圖示。\n・秘寶詳情會寫出鑲了什麼套裝石；套裝件數會列出是哪幾個部位。\n・套裝頁的「解套」可以選要解除哪一個部位，確認前會寫出少掉什麼效果。\n\n【說明】\n・總戰力從熱更 18 起換了新算法，把暴擊倍率和紅裝特效算進來，所以同樣的裝備數字會比以前高，這不是實力突然變強。",
-                  "en":  "[Easier to use]\n- Gem page fix: the three sockets now line up, more of your gems fit on screen, and tier badges no longer cover the icons.\n- Relic details now show the Set Stone in them, and set counts list which slots are included.\n- \"Unbind\" on the Set page now lets you choose which slot to remove, and shows which bonus you lose before you confirm.\n\n[Note]\n- Since hot update 18, Total Power uses a new formula that counts Crit DMG and Red Gear effects. The same gear shows a higher number than before. It does not mean you suddenly got stronger."
+                  "zh":  "【新东西】\n・灵枢图改版：改成一整页看得完的图，点节点先看效果和花费，按「确认加点」才加；取消加点、重置都免费。\n・炼狱副本会跟着进度变强：每通关炼狱一章的第 10 关，首领的生命和攻击就提高一次。普通、困难副本的难度不变。\n・平安符改成每人各挡两下：第一次受到致命伤害时留 1 点生命；第一次生命低于 30% 时，完全挡下接着的下一招，之后 1～3 秒内不受伤害。挡不住毒。不再给护盾，也没有全队次数限制。\n\n【掉落提高】\n・装备副本的专属红装机率：困难 12% 变 15%，炼狱 10% 变 15%；第 4 首领照旧再多 5%。\n・炼狱装备副本：通关炼 4-06，或队伍有人到 80 级后，红装和一般装备升为 LV5，套装碎片升为 3 级。\n\n【操作更好用】\n・队伍的心法、技能、属性、灵枢图四页重新排过，内容看得到更多。\n・套装页每人一张卡，七个部位一眼看完；点人物就能镶套装石或解套。\n・建筑、天玑阁、试炼塔、珍宝阁、开脉、炼丹房重新排过，常用的按钮不用再往下卷。\n・战斗画面的招式名和伤害数字少了重叠；提示移到最上方，不再挡住中间的内容。\n・属性改成看得懂的写法：暴击直接写暴击率 %，急速直接写速度，暴击倍率写 %。数值没有变。\n・「受到伤害减少」的说明重写：直接写平常和被全队招式打到时各少受多少。\n・属性页的「大招伤害」「受控减少」「大招治疗」补上主修和心法的加成，「受到伤害减少」算进命星的代价。只是以前漏写，实际战斗没有变。\n・主修推荐会看角色：承伤角色也会推荐给自己护盾的主修。",
+                  "zh_TW":  "【新東西】\n・靈樞圖改版：改成一整頁看得完的圖，點節點先看效果和花費，按「確認加點」才加；取消加點、重置都免費。\n・煉獄副本會跟著進度變強：每通關煉獄一章的第 10 關，首領的生命和攻擊就提高一次。普通、困難副本的難度不變。\n・平安符改成每人各擋兩下：第一次受到致命傷害時留 1 點生命；第一次生命低於 30% 時，完全擋下接著的下一招，之後 1～3 秒內不受傷害。擋不住毒。不再給護盾，也沒有全隊次數限制。\n\n【掉落提高】\n・裝備副本的專屬紅裝機率：困難 12% 變 15%，煉獄 10% 變 15%；第 4 首領照舊再多 5%。\n・煉獄裝備副本：通關煉 4-06，或隊伍有人到 80 級後，紅裝和一般裝備升為 LV5，套裝碎片升為 3 級。\n\n【操作更好用】\n・隊伍的心法、技能、屬性、靈樞圖四頁重新排過，內容看得到更多。\n・套裝頁每人一張卡，七個部位一眼看完；點人物就能鑲套裝石或解套。\n・建築、天璣閣、試煉塔、珍寶閣、開脈、煉丹房重新排過，常用的按鈕不用再往下捲。\n・戰鬥畫面的招式名和傷害數字少了重疊；提示移到最上方，不再擋住中間的內容。\n・屬性改成看得懂的寫法：暴擊直接寫暴擊率 %，急速直接寫速度，暴擊倍率寫 %。數值沒有變。\n・「受到傷害減少」的說明重寫：直接寫平常和被全隊招式打到時各少受多少。\n・屬性頁的「大招傷害」「受控減少」「大招治療」補上主修和心法的加成，「受到傷害減少」算進命星的代價。只是以前漏寫，實際戰鬥沒有變。\n・主修推薦會看角色：承傷角色也會推薦給自己護盾的主修。",
+                  "en":  "[New]\n- Spirit Chart redesign: the whole chart now fits on one page. Tap a node to see its effect and cost, then press \"Confirm\" to spend points. Removing points and resetting are free.\n- Purgatory Dungeons now grow with you: each time you clear Stage 10 of a Purgatory chapter, boss HP and ATK go up. Normal and Hard Dungeons are unchanged.\n- Safety Charm now blocks twice for each wearer: the first fatal hit leaves 1 HP, and the first time HP drops below 30%, the next attack is fully blocked, then no damage is taken for 1 to 3 seconds. Poison is not blocked. It no longer gives a shield, and the party-wide limit is gone.\n\n[Better drops]\n- Signature Red Gear chance in Gear Dungeons: Hard 12% to 15%, Purgatory 10% to 15%. The 4th boss still adds 5%.\n- Purgatory Gear Dungeon: after clearing Purgatory 4-06, or once your party has a Lv.80 hero, Red Gear and normal gear become LV5 and Set Shards become Lv.3.\n\n[Easier to use]\n- The Manual, Skills, Stats and Spirit Chart tabs on the Party page show more at once.\n- The Set page now has one card per hero with all seven slots. Tap a hero to socket or unbind.\n- Buildings, Star Pavilion, Trial Tower, Treasure Pavilion, Open Meridian and the Alchemy Lab were rearranged so common buttons need less scrolling.\n- Move names and damage numbers overlap less in battle. Pop-up notices now appear at the very top and no longer cover the middle of the screen.\n- Stats are easier to read: Crit is shown as Crit Rate %, Haste as SPD, and Crit Mult as %. The numbers themselves have not changed.\n- The \"DMG Reduction\" info is rewritten: it now says how much less damage you take normally and from Skills that hit the whole Party.\n- On the Stats page, \"Ultimate DMG\", \"Shorter CC Duration\" and \"Ultimate Heal\" now include Core Manual and Manual bonuses, and \"DMG Reduction\" now includes Fate Star costs. They were only missing from the page. Battles have not changed.\n- Core Manual picks now look at the hero: for tanks, ones that give the hero a Shield are recommended too."
               },
-    "published":  "2027-01-01T15:03:14Z"
+    "published":  "2027-01-01T18:15:02Z"
 }
